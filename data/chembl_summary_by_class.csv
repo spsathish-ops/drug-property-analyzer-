@@ -1,0 +1,14 @@
+drug_class,n_drugs,median_MW,median_logP,median_TPSA,pct_breaking_rule
+Nervous system,345,287.4,2.7,44.1,6.4
+Antineoplastic & immunomodulating,227,437.5,3.3,94.2,37.0
+Anti-infectives (systemic),205,424.4,0.9,122.5,38.5
+Cardiovascular,201,357.8,2.5,81.5,17.4
+Alimentary tract & metabolism,187,344.8,2.7,75.9,23.0
+Dermatological,106,324.9,3.5,58.7,36.8
+Respiratory,105,334.3,3.5,45.2,21.0
+Genito-urinary & sex hormones,93,357.5,3.8,52.6,21.5
+Various,90,301.7,0.8,67.8,38.9
+Musculo-skeletal,87,291.7,3.2,60.4,18.4
+Sensory organs,74,310.5,2.2,84.3,20.3
+Blood,60,344.9,2.4,94.0,21.7
+Antiparasitic,47,302.4,3.0,52.2,23.4
