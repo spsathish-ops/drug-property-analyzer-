@@ -1,11 +1,3 @@
-"""v2 Step 1: download approved small-molecule drugs from ChEMBL with ATC codes.
-
-ATC (Anatomical Therapeutic Chemical) is the WHO drug classification.
-The first letter of an ATC code is the main therapeutic group
-(e.g. N = Nervous system, C = Cardiovascular, J = Anti-infectives).
-
-Output: data/chembl_approved.csv
-"""
 import os
 
 import pandas as pd
@@ -33,7 +25,7 @@ def main():
     os.makedirs("data", exist_ok=True)
     molecule = new_client.molecule
 
-    # max_phase=4 means approved drugs
+   
     results = molecule.filter(max_phase=4).only([
         "molecule_chembl_id",
         "pref_name",
@@ -48,7 +40,7 @@ def main():
             print(f"Checked {i} molecules so far...")
 
         if m.get("molecule_type") != "Small molecule":
-            continue  # skip antibodies, proteins, etc.
+            continue  
 
         structures = m.get("molecule_structures") or {}
         smiles = structures.get("canonical_smiles")
@@ -56,7 +48,7 @@ def main():
         if not smiles or not atc_codes:
             continue
 
-        main_code = atc_codes[0]          # use the first ATC code as the main one
+        main_code = atc_codes[0]         
         group = main_code[0]
         if group not in ATC_LEVEL1:
             continue
