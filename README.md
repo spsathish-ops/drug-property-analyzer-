@@ -2,7 +2,7 @@
 
 Do approved drugs from different therapeutic classes occupy different
 physicochemical space? This project calculates molecular properties
-(MW, logP, TPSA, H-bond donors/acceptors, rotatable bonds) for 40
+(MW, logP, TPSA, H-bond donors/acceptors, rotatable bonds) for 
 approved drugs across five classes and checks them against Lipinski's
 Rule of Five.
 
